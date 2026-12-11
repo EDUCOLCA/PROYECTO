@@ -1,4 +1,4 @@
-package Model;
+package model;
 
 public enum Familia {
     SOLANACEAS("Tomate, pimiento, berenjena, patata"),
